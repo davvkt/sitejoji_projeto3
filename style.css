@@ -1,0 +1,333 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #000000;
+    color: #f4f4f4;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.navbar {
+    background-color: #000000;
+    padding: 1rem 0;
+    border-bottom: 2px solid #111; 
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #F5F5F5;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.navbar .nav-links li {
+    margin-left: 20px;
+}
+
+.navbar .nav-links a {
+    color: #F5F5F5;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.hero {
+    position: relative; 
+    height: 60vh;
+    text-align: center;
+    color: #F5F5F5;
+}
+
+.hero-slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    
+    box-shadow: inset 0 0 0 100vw rgba(0, 0, 0, 0.6);
+
+    opacity: 0; 
+    
+    transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%; 
+}
+
+.hero-logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.cta-button {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #640000; 
+    color: #F5F5F5; 
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #e7a4a4; 
+}
+
+.feature-section {
+    background-color: #000000;
+    padding: 4rem 0;
+    border-top: 2px solid #222;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+    color: #CC0000;
+    margin-bottom: 3rem;
+}
+
+.album-feature {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.album-feature.reverse {
+    flex-direction: row-reverse;
+}
+
+.album-text {
+    flex: 1;
+}
+
+.album-image {
+    flex: 1;
+}
+
+.album-text h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #CC0000;
+    margin-bottom: 1rem;
+}
+
+.album-text p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1rem;
+    color: #f4f4f4;
+    line-height: 1.7;
+}
+
+.album-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.highlights-section {
+    background-color: #000000;
+    padding: 4rem 0;
+    border-top: 2px solid #222;
+}
+
+.highlights-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.highlight-item {
+    flex: 1;
+    text-align: center;
+}
+
+.highlight-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #CC0000;
+    margin: 0 auto 1.5rem auto;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 2.5rem;
+}
+
+.highlight-item h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #F5F5F5;
+    margin-bottom: 1rem;
+}
+
+.highlight-item p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+    color: #f4f4f4;
+    line-height: 1.6;
+}
+
+.tour-section {
+    background-color: #000000;
+    padding: 4rem 0;
+    border-top: 2px solid #222;
+}
+
+.tour-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.show-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 1rem;
+    border-bottom: 1px solid #333;
+}
+
+.show-item:last-child {
+    border-bottom: none;
+}
+
+.show-date {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #F5F5F5;
+    flex: 1;
+}
+
+.show-location {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1rem;
+    color: #f4f4f4;
+    flex: 2;
+}
+
+.show-venue {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1rem;
+    color: #aaa;
+    flex: 2;
+}
+
+.ticket-button {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    border: 2px solid #CC0000;
+    color: #F5F5F5;
+    background-color: transparent;
+    flex: 0 0 120px;
+    text-align: center;
+}
+
+.ticket-button:hover {
+    background-color: #CC0000;
+    color: #F5F5F5;
+}
+
+.ticket-button.sold-out {
+    background-color: #333;
+    border-color: #333;
+    color: #888;
+    cursor: not-allowed;
+}
+
+.ticket-button.sold-out:hover {
+    background-color: #333;
+    color: #888;
+}
+
+.footer {
+    background-color: #000000;
+    padding: 3rem 0;
+    border-top: 2px solid #222;
+    text-align: center;
+    color: #888;
+}
+
+.footer p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.footer p:first-child {
+    margin-bottom: 0.5rem;
+}
